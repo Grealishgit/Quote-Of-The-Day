@@ -75,7 +75,7 @@ async function handleCopy() {
         </div>
 
         <span
-          class="pointer-events-none absolute -top-6 -left-2 -z-0 font-serif text-[7rem] leading-none text-amber-500/10 select-none dark:text-amber-400/10"
+          class="pointer-events-none absolute -top-6 -left-2 z-0 font-serif text-[7rem] leading-none text-amber-500/10 select-none dark:text-amber-400/10"
           aria-hidden="true"
         >
           &ldquo;
@@ -88,7 +88,7 @@ async function handleCopy() {
             {{ quote.text }}
           </blockquote>
           <figcaption class="mt-6 text-base font-medium text-stone-500 dark:text-stone-400">
-            &mdash; {{ quote.author }}
+            by {{ quote.author }}
           </figcaption>
         </figure>
       </div>

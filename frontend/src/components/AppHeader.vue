@@ -13,11 +13,11 @@ const { isDark, toggleTheme } = useTheme()
   >
     <div class="mx-auto flex h-16 w-full items-center justify-between px-4 sm:px-6">
       <RouterLink to="/" class="flex items-center gap-2 text-lg font-semibold tracking-tight">
-        <span
+        <!-- <span
           class="flex size-8 items-center justify-center rounded-lg bg-amber-500 text-stone-950 shadow-sm"
         >
           <icon-quote class="size-4" />
-        </span>
+        </span> -->
         <span>Quote of the Day</span>
       </RouterLink>
 
@@ -36,6 +36,14 @@ const { isDark, toggleTheme } = useTheme()
           active-class="bg-stone-200/70 text-stone-900 dark:bg-stone-800 dark:text-stone-100"
         >
           About
+        </RouterLink>
+
+         <RouterLink
+          to="/api"
+          class="rounded-md px-3 py-1.5 text-sm font-medium text-stone-600 transition hover:bg-stone-200/70 hover:text-stone-900 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-stone-100"
+          active-class="bg-stone-200/70 text-stone-900 dark:bg-stone-800 dark:text-stone-100"
+        >
+          API
         </RouterLink>
 
         <button
