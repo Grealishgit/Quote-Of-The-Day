@@ -96,7 +96,7 @@ async function send(endpoint: Endpoint) {
     try {
       pretty = JSON.stringify(JSON.parse(text), null, 2)
     } catch {
-      // Non-JSON response — show raw text.
+      // Non-JSON response - show raw text.
     }
     results[endpoint.id] = { status: response.status, body: pretty, loading: false }
   } catch (error) {
@@ -147,7 +147,7 @@ async function send(endpoint: Endpoint) {
           <code class="font-mono text-sm font-medium text-stone-800 dark:text-stone-100">
             /api{{ endpoint.path }}
           </code>
-          <span class="text-sm text-stone-500 dark:text-stone-400">— {{ endpoint.title }}</span>
+          <span class="text-sm text-stone-500 dark:text-stone-400">- {{ endpoint.title }}</span>
         </div>
         <p class="mt-2 text-sm text-stone-600 dark:text-stone-400">{{ endpoint.description }}</p>
 

@@ -1,4 +1,4 @@
-# Quote of the Day — Backend
+# Quote of the Day - Backend
 
 Node.js + Express 5 REST API that serves the quotes stored in `lib/quotes.js`
 (577 raw entries, deduplicated to 556 unique quotes at load time).
@@ -19,7 +19,7 @@ other client can call the API directly.
 
 | Method | Path                      | Description                                              |
 | ------ | ------------------------- | -------------------------------------------------------- |
-| GET    | `/api`                    | API index — lists every endpoint                         |
+| GET    | `/api`                    | API index - lists every endpoint                         |
 | GET    | `/api/health`             | Health check (`status`, `quotes`, `uptime`)              |
 | GET    | `/api/quotes`             | List quotes (paginated, searchable, sortable)            |
 | GET    | `/api/quotes/random`      | One random quote                                         |
@@ -30,8 +30,8 @@ other client can call the API directly.
 
 | Query    | Values                 | Default | Notes                          |
 | -------- | ---------------------- | ------- | ------------------------------ |
-| `q`      | text                   | —       | Matches text and author        |
-| `author` | text                   | —       | Case-insensitive exact match   |
+| `q`      | text                   | -       | Matches text and author        |
+| `author` | text                   | -       | Case-insensitive exact match   |
 | `sort`   | `id`, `author`, `text` | `id`    | Invalid values → `400`         |
 | `order`  | `asc`, `desc`          | `asc`   | Invalid values → `400`         |
 | `page`   | integer ≥ 1            | `1`     |                                |
@@ -68,7 +68,7 @@ Response: `{ "quote": { "id", "text", "author" } }`, or `404` with
 ## Layout
 
 ```
-server.js                  # entry point — listens on PORT
+server.js                  # entry point - listens on PORT
 app.js                     # Express app (exported createApp() for tests)
 routes/quoteRoutes.js      # /api/quotes router
 controllers/quoteController.js

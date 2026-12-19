@@ -327,7 +327,7 @@ export const quotes = [
         author: "Edsger W. Dijkstra"
     },
     {
-        text: "How do we convince people that in programming simplicity and clarity — in short: what mathematicians call \"elegance\" — are not a dispensable luxury, but a crucial matter that decides between success and failure?",
+        text: "How do we convince people that in programming simplicity and clarity - in short: what mathematicians call \"elegance\" - are not a dispensable luxury, but a crucial matter that decides between success and failure?",
         author: "Edsger W. Dijkstra"
     },
     { text: "Adding manpower to a late software project makes it later.", author: "Fred Brooks" },
@@ -669,7 +669,7 @@ export const quotes = [
         author: "Charles Babbage"
     },
     {
-        text: "We have already mentioned what may, perhaps, appear paradoxical to some of our readers, — that the division of labour can be applied with equal success to mental as to mechanical operations, and that it ensures in both the same economy of time.",
+        text: "We have already mentioned what may, perhaps, appear paradoxical to some of our readers, - that the division of labour can be applied with equal success to mental as to mechanical operations, and that it ensures in both the same economy of time.",
         author: "Charles Babbage"
     },
     {
@@ -701,7 +701,7 @@ export const quotes = [
         author: "Edsger W. Dijkstra"
     },
     {
-        text: "Don't blame me for the fact that competent programming will be too difficult for \"the average programmer\" — you must not fall into the trap of rejecting a surgical technique because it is beyond the capabilities of the barber in his shop around the corner.",
+        text: "Don't blame me for the fact that competent programming will be too difficult for \"the average programmer\" - you must not fall into the trap of rejecting a surgical technique because it is beyond the capabilities of the barber in his shop around the corner.",
         author: "Edsger W. Dijkstra"
     },
     {
@@ -1494,7 +1494,7 @@ export const quotes = [
         author: "Danny Hillis"
     },
     {
-        text: "Every computer language has its Shakespeares, and it is a joy to read their code. A well-written computer program possesses style, finesse, even humor—and a clarity that rivals the best prose.",
+        text: "Every computer language has its Shakespeares, and it is a joy to read their code. A well-written computer program possesses style, finesse, even humor-and a clarity that rivals the best prose.",
         author: "Danny Hillis"
     },
     {
@@ -1518,7 +1518,7 @@ export const quotes = [
         author: "Fred Brooks"
     },
     {
-        text: "One of the greatest joys in computer programming is discovering a new, faster, more efficient algorithm for doing something — particularly if a lot of well-respected people have come up with worse solutions.",
+        text: "One of the greatest joys in computer programming is discovering a new, faster, more efficient algorithm for doing something - particularly if a lot of well-respected people have come up with worse solutions.",
         author: "Danny Hillis"
     },
     {
@@ -1698,7 +1698,7 @@ export const quotes = [
         author: "John McCarthy (computer scientist)"
     },
     {
-        text: "A framework can provide 90% of the features we need quickly — giving us a false sense of confidence early in the development cycle — and then be frustratingly hard when it comes to implementing the last 10%.",
+        text: "A framework can provide 90% of the features we need quickly - giving us a false sense of confidence early in the development cycle - and then be frustratingly hard when it comes to implementing the last 10%.",
         author: "Tony Parisi (software developer)"
     },
     {
@@ -1879,7 +1879,7 @@ export const quotes = [
         author: "Michael Hawley"
     },
     {
-        text: "One of the things I’ve been pushing is code reading. I think that is the most useful thing that a community of programmers can do for each other—spend time on a regular basis reading each other’s code.",
+        text: "One of the things I’ve been pushing is code reading. I think that is the most useful thing that a community of programmers can do for each other-spend time on a regular basis reading each other’s code.",
         author: "Douglas Crockford"
     },
     {
@@ -1903,7 +1903,7 @@ export const quotes = [
         author: "Jaron Lanier"
     },
     {
-        text: "If you start removing things, if you get to the point where if you were to remove anything more it would not work any more — at this point it is beautiful.",
+        text: "If you start removing things, if you get to the point where if you were to remove anything more it would not work any more - at this point it is beautiful.",
         author: "Joe Armstrong (programmer)"
     },
     {
@@ -1975,11 +1975,11 @@ export const quotes = [
         author: "Donald Knuth"
     },
     {
-        text: "I’ve got this need to program. I wake up in the morning with sentences of a literate program. Before breakfast — I’m sure poets must feel this — I have to go to the computer and write this paragraph and then I can eat and I’m happy.",
+        text: "I’ve got this need to program. I wake up in the morning with sentences of a literate program. Before breakfast - I’m sure poets must feel this - I have to go to the computer and write this paragraph and then I can eat and I’m happy.",
         author: "Donald Knuth"
     },
     {
-        text: "The more varieties of different kinds of notations are still useful — don’t only read the people who code like you.",
+        text: "The more varieties of different kinds of notations are still useful - don’t only read the people who code like you.",
         author: "Donald Knuth"
     },
     {
@@ -2155,7 +2155,7 @@ export const quotes = [
         author: "Marvin Minsky"
     },
     {
-        text: "I just had to take the hypertext idea and connect it to the TCP and DNS ideas and — ta-da!— the World Wide Web.",
+        text: "I just had to take the hypertext idea and connect it to the TCP and DNS ideas and - ta-da!- the World Wide Web.",
         author: "Tim Berners-Lee"
     },
     {

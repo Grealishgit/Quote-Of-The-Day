@@ -17,13 +17,13 @@ const router = createRouter({
       // this generates a separate chunk (About.[hash].js) for this route
       // which is lazy-loaded when the route is visited.
       component: () => import('../views/AboutView.vue'),
-      meta: { title: 'About — Quote of the Day' },
+      meta: { title: 'About - Quote of the Day' },
     },
     {
       path: '/api',
       name: 'api',
       component: () => import('../views/ApiView.vue'),
-      meta: { title: 'API — Quote of the Day' },
+      meta: { title: 'API - Quote of the Day' },
     },
   ],
   scrollBehavior: () => ({ top: 0 }),

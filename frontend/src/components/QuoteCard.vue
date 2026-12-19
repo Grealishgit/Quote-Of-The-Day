@@ -26,7 +26,7 @@ onBeforeUnmount(() => clearTimeout(copiedTimer))
 
 async function handleCopy() {
   if (!props.quote) return
-  const ok = await copyText(`"${props.quote.text}" — ${props.quote.author}`)
+  const ok = await copyText(`"${props.quote.text}" - ${props.quote.author}`)
   if (!ok) return
   copied.value = true
   clearTimeout(copiedTimer)

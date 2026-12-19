@@ -1,7 +1,7 @@
 {
   "name": "backend",
   "version": "1.0.0",
-  "description": "Quote of the Day backend — serves random quotes and dispatches them via ntfy and WhatsApp.",
+  "description": "Quote of the Day backend - serves random quotes and dispatches them via ntfy and WhatsApp.",
   "main": "server.js",
   "scripts": {
     "test": "node --test",

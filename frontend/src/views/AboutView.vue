@@ -3,7 +3,7 @@ const channels = [
   {
     name: 'ntfy',
     description:
-      'Push notifications delivered to your phone or desktop through an ntfy topic — no account or app setup required on the receiving side.',
+      'Push notifications delivered to your phone or desktop through an ntfy topic - no account or app setup required on the receiving side.',
     tag: 'Push',
   },
   {
@@ -55,14 +55,14 @@ const channels = [
         <li class="flex gap-2">
           <span class="text-amber-500" aria-hidden="true">&#8226;</span>
           <span
-            ><strong class="font-medium text-stone-800 dark:text-stone-200">Frontend</strong> — Vue
+            ><strong class="font-medium text-stone-800 dark:text-stone-200">Frontend</strong> - Vue
             3, TypeScript, Vite and Tailwind CSS.</span
           >
         </li>
         <li class="flex gap-2">
           <span class="text-amber-500" aria-hidden="true">&#8226;</span>
           <span
-            ><strong class="font-medium text-stone-800 dark:text-stone-200">Backend</strong> —
+            ><strong class="font-medium text-stone-800 dark:text-stone-200">Backend</strong> -
             Node.js and Express, serving random quotes and dispatching them via ntfy and
             WhatsApp.</span
           >

@@ -62,7 +62,7 @@ export function listQuotes(req, res) {
   })
 }
 
-/** GET /api/quotes/random?exclude=<id>&author=<name> — a random quote. */
+/** GET /api/quotes/random?exclude=<id>&author=<name> - a random quote. */
 export function getRandom(req, res) {
   const exclude = firstString(req.query.exclude)
   const author = firstString(req.query.author)
@@ -75,13 +75,13 @@ export function getRandom(req, res) {
   res.json({ quote, total: getQuoteCount() })
 }
 
-/** GET /api/quotes/authors — distinct authors with quote counts. */
+/** GET /api/quotes/authors - distinct authors with quote counts. */
 export function listAuthors(req, res) {
   const authors = getAuthors()
   res.json({ count: authors.length, authors })
 }
 
-/** GET /api/quotes/:id — a single quote by id. */
+/** GET /api/quotes/:id - a single quote by id. */
 export function getQuote(req, res) {
   const quote = getQuoteById(req.params.id)
 

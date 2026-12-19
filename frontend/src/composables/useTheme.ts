@@ -41,7 +41,7 @@ export function useTheme() {
       if (value === 'system') localStorage.removeItem(STORAGE_KEY)
       else localStorage.setItem(STORAGE_KEY, value)
     } catch {
-      // Ignore storage failures — the theme still applies for this session.
+      // Ignore storage failures - the theme still applies for this session.
     }
     applyTheme()
   })
