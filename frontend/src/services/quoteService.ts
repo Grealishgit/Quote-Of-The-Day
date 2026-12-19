@@ -21,7 +21,6 @@ function toQuote(raw: unknown): Quote | null {
 
   const text = candidate.text ?? candidate.quote
   const author = candidate.author ?? 'Unknown'
-  const category = candidate.category ?? 'General'
 
   if (typeof text !== 'string' || text.trim() === '') return null
 
@@ -29,22 +28,29 @@ function toQuote(raw: unknown): Quote | null {
     id: String(candidate.id ?? text),
     text: text.trim(),
     author: typeof author === 'string' ? author : String(author),
-    category: typeof category === 'string' ? category : String(category),
+    ...(typeof candidate.category === 'string' && candidate.category.trim() !== ''
+      ? { category: candidate.category.trim() }
+      : {}),
   }
 }
 
 /**
  * Fetch a random quote from the backend (`GET /api/quotes/random`).
+ * Pass `excludeId` to avoid the quote currently on screen.
  * Rejects on network error, timeout, HTTP error, or an unparseable payload.
  */
-export async function fetchRandomQuoteFromApi(signal?: AbortSignal): Promise<Quote> {
+export async function fetchRandomQuoteFromApi(
+  excludeId?: string,
+  signal?: AbortSignal,
+): Promise<Quote> {
   const controller = new AbortController()
   const timeout = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS)
   const onAbort = () => controller.abort()
   signal?.addEventListener('abort', onAbort, { once: true })
 
   try {
-    const response = await fetch(`${API_BASE_URL}/quotes/random`, {
+    const query = excludeId ? `?exclude=${encodeURIComponent(excludeId)}` : ''
+    const response = await fetch(`${API_BASE_URL}/quotes/random${query}`, {
       headers: { Accept: 'application/json' },
       signal: controller.signal,
     })

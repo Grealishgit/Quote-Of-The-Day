@@ -24,7 +24,7 @@ export function useRandomQuote() {
     error.value = null
 
     try {
-      const fetched = await fetchRandomQuoteFromApi()
+      const fetched = await fetchRandomQuoteFromApi(quote.value?.id)
       if (id !== requestId) return
       quote.value = fetched
       source.value = 'api'

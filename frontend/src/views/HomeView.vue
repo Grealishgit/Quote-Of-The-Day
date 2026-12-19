@@ -29,11 +29,8 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
 </script>
 
 <template>
-  <section class="mx-auto w-full max-w-3xl px-4 py-12 sm:px-6 sm:py-16">
+  <section class="mx-auto w-full max-w-5xl px-4 py-12 sm:px-6 sm:py-16">
     <div class="mb-8 text-center">
-      <p class="text-sm font-semibold tracking-widest text-amber-600 uppercase dark:text-amber-400">
-        Daily Inspiration
-      </p>
       <h1 class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">Quote of the Day</h1>
       <p class="mx-auto mt-3 max-w-xl text-base text-stone-600 dark:text-stone-400">
         Refresh the page or hit the button for a fresh dose of wisdom.

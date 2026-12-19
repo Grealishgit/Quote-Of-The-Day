@@ -11,7 +11,7 @@ const { isDark, toggleTheme } = useTheme()
   <header
     class="sticky top-0 z-20 border-b border-stone-200/70 bg-stone-50/80 backdrop-blur dark:border-stone-800/70 dark:bg-stone-950/80"
   >
-    <div class="mx-auto flex h-16 max-w-5xl items-center justify-between px-4 sm:px-6">
+    <div class="mx-auto flex h-16 w-full items-center justify-between px-4 sm:px-6">
       <RouterLink to="/" class="flex items-center gap-2 text-lg font-semibold tracking-tight">
         <span
           class="flex size-8 items-center justify-center rounded-lg bg-amber-500 text-stone-950 shadow-sm"

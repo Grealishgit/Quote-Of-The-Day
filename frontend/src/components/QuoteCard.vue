@@ -55,10 +55,12 @@ async function handleCopy() {
       <div v-if="quote" :key="quote.text" class="relative">
         <div class="flex items-start justify-between gap-4">
           <span
+            v-if="quote.category"
             class="inline-flex items-center rounded-full bg-amber-500/10 px-3 py-1 text-xs font-semibold tracking-wider text-amber-700 uppercase dark:bg-amber-400/10 dark:text-amber-400"
           >
             {{ quote.category }}
           </span>
+          <span v-else aria-hidden="true" />
 
           <button
             type="button"
