@@ -32,9 +32,6 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
   <section class="mx-auto w-full max-w-5xl px-4 py-12 sm:px-6 sm:py-16">
     <div class="mb-8 text-center">
       <h1 class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">Quote of the Day</h1>
-      <p class="mx-auto mt-3 max-w-xl text-base text-stone-600 dark:text-stone-400">
-        Refresh the page or hit the button for a fresh dose of wisdom.
-      </p>
     </div>
 
     <QuoteCard :quote="quote" :source="source" />
@@ -42,7 +39,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
     <div class="mt-8 flex flex-col items-center gap-4">
       <button
         type="button"
-        class="group inline-flex items-center gap-2.5 rounded-full bg-stone-900 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-stone-900/20 transition hover:bg-amber-600 hover:shadow-amber-600/25 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500 disabled:cursor-wait disabled:opacity-70 dark:bg-amber-500 dark:text-stone-950 dark:hover:bg-amber-400"
+        class="group cursor-pointer inline-flex items-center gap-2.5 rounded-full bg-stone-900 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-stone-900/20 transition hover:bg-amber-600 hover:shadow-amber-600/25 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500 disabled:cursor-wait disabled:opacity-70 dark:bg-amber-500 dark:text-stone-950 dark:hover:bg-amber-400"
         :disabled="isLoading"
         @click="fetchRandomQuote"
       >
@@ -50,13 +47,13 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
           class="size-4.5 transition-transform duration-500"
           :class="{ 'animate-spin': isLoading }"
         />
-        {{ isLoading ? 'Fetching…' : 'New Quote' }}
+        {{ isLoading ? 'Fetching Quotes...' : 'New Quote' }}
       </button>
 
       <p class="text-xs text-stone-500 dark:text-stone-500">
         or press
         <kbd
-          class="rounded-md border border-stone-300 bg-white px-1.5 py-0.5 font-sans text-[0.7rem] font-semibold text-stone-700 shadow-sm dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300"
+          class="rounded-md border mx-2 border-stone-300 bg-white px-1.5 py-0.5 font-sans text-[0.7rem] font-semibold text-stone-700 shadow-sm dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300"
         >
           R
         </kbd>

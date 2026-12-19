@@ -40,7 +40,7 @@ const { isDark, toggleTheme } = useTheme()
 
         <button
           type="button"
-          class="ml-2 flex size-9 items-center justify-center rounded-full border border-stone-300 text-stone-600 transition hover:bg-stone-200/70 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500 dark:border-stone-700 dark:text-stone-300 dark:hover:bg-stone-800 dark:hover:text-stone-100"
+          class="ml-2 flex cursor-pointer size-9 items-center justify-center rounded-full border border-stone-300 text-stone-600 transition hover:bg-stone-200/70 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500 dark:border-stone-700 dark:text-stone-300 dark:hover:bg-stone-800 dark:hover:text-stone-100"
           :aria-label="isDark ? 'Switch to light theme' : 'Switch to dark theme'"
           :title="isDark ? 'Switch to light theme' : 'Switch to dark theme'"
           @click="toggleTheme"

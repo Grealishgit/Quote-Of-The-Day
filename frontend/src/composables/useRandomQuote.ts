@@ -31,7 +31,7 @@ export function useRandomQuote() {
     } catch {
       if (id !== requestId) return
       showLocalQuote()
-      error.value = 'Could not reach the quote server — showing a local quote instead.'
+      error.value = 'Could not reach the quote server, showing a local quote instead.'
     } finally {
       if (id === requestId) isLoading.value = false
     }
