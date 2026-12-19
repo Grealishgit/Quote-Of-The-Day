@@ -20,6 +20,11 @@ export default defineConfig({
       '/api': {
         target: 'http://localhost:3000',
         changeOrigin: true,
+        // Browser navigation to /api (the docs page) must reach the SPA, not Express.
+        bypass: (req) => {
+          if (req.headers.accept?.includes('text/html')) return '/index.html'
+          return undefined
+        },
       },
     },
   },

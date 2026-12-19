@@ -19,6 +19,12 @@ const router = createRouter({
       component: () => import('../views/AboutView.vue'),
       meta: { title: 'About — Quote of the Day' },
     },
+    {
+      path: '/api',
+      name: 'api',
+      component: () => import('../views/ApiView.vue'),
+      meta: { title: 'API — Quote of the Day' },
+    },
   ],
   scrollBehavior: () => ({ top: 0 }),
 })
