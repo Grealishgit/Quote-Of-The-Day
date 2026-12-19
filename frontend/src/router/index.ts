@@ -8,6 +8,7 @@ const router = createRouter({
       path: '/',
       name: 'home',
       component: HomeView,
+      meta: { title: 'Quote of the Day' },
     },
     {
       path: '/about',
@@ -16,8 +17,16 @@ const router = createRouter({
       // this generates a separate chunk (About.[hash].js) for this route
       // which is lazy-loaded when the route is visited.
       component: () => import('../views/AboutView.vue'),
+      meta: { title: 'About — Quote of the Day' },
     },
   ],
+  scrollBehavior: () => ({ top: 0 }),
+})
+
+router.afterEach((to) => {
+  if (typeof to.meta.title === 'string') {
+    document.title = to.meta.title
+  }
 })
 
 export default router
